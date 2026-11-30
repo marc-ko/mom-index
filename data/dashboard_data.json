@@ -1,28 +1,41 @@
 {
   "latest": {
-    "date": "2026-11-29",
-    "timestamp": "2026-11-29T08:35:43.043569",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T08:46:36.611136",
     "sectors": {
       "nasdaq": {
-        "index": 24.9,
+        "index": 28.2,
         "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
         "details": {
-          "total_posts": 97,
-          "valid_posts": 96,
+          "total_posts": 94,
+          "valid_posts": 93,
           "spam_posts": 1,
-          "newbie_posts": 19,
-          "pure_newbie": 5,
-          "newbie_ratio": 19.8,
-          "avg_newbie_score": 44.6,
-          "avg_sentiment": 9.5,
-          "purity_signal": 26.3,
-          "mom_buy_index": 10.0,
+          "newbie_posts": 18,
+          "pure_newbie": 7,
+          "newbie_ratio": 19.4,
+          "avg_newbie_score": 45.9,
+          "avg_sentiment": 15.8,
+          "purity_signal": 38.9,
+          "mom_buy_index": 11.6,
           "mom_sell_index": 0.0,
           "buy_sell_ratio": 3.0,
           "buy_count": 3,
           "sell_count": 0
         },
         "top_newbie_posts": [
+          {
+            "title": "真不懂小红书上有些人跟疯了一样喜欢定投",
+            "score": 78.4,
+            "level": "纯小白",
+            "reasoning": "语义分类: 作者小白=95, 面向小白=10, 决策依赖=80, 基础缺口=97, 营销=3, 专业深度=4. 证据: 真不懂, 小红书, 有些人.",
+            "sentiment": 0.3,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": [
+              "语义判断: 作者像真实小白 (95/100)",
+              "语义判断: 依赖他人决策 (80/100)"
+            ]
+          },
           {
             "title": "新手请问下，周五全仓买的，周一有三个点吧",
             "score": 75.0,
@@ -34,6 +47,19 @@
             "key_signals": [
               "语义判断: 作者像真实小白 (90/100)",
               "语义判断: 依赖他人决策 (70/100)"
+            ]
+          },
+          {
+            "title": "留学生第一支长持美股有推荐的吗",
+            "score": 74.2,
+            "level": "纯小白",
+            "reasoning": "语义分类: 作者小白=85, 面向小白=10, 决策依赖=80, 基础缺口=85, 营销=0, 专业深度=0. 证据: 留学生第一支长持美股有推荐的吗.",
+            "sentiment": 0.0,
+            "intent": "buy",
+            "intent_label": "🟢 买入",
+            "key_signals": [
+              "语义判断: 作者像真实小白 (85/100)",
+              "语义判断: 依赖他人决策 (80/100)"
             ]
           },
           {
@@ -50,90 +76,64 @@
             ]
           },
           {
-            "title": "想找纳指加仓不受限的标的，找了很久，融通价值混合额",
-            "score": 57.0,
+            "title": "纳指，现在处于什么阶段",
+            "score": 58.0,
             "level": "纯小白",
-            "reasoning": "语义分类: 作者小白=70, 面向小白=80, 决策依赖=80, 基础缺口=60, 营销=0, 专业深度=10. 证据: 想找纳指加仓不受限的标的, 找了很久, 融通价值混合额.",
+            "reasoning": "语义分类: 作者小白=70, 面向小白=10, 决策依赖=60, 基础缺口=80, 营销=0, 专业深度=10. 证据: 纳指，现在处于什么阶段.",
             "sentiment": 0.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": [
-              "语义判断: 作者像真实小白 (70/100)",
-              "语义判断: 依赖他人决策 (80/100)"
-            ]
-          },
-          {
-            "title": "还有溢价率3%，1.2元/股机会吗？",
-            "score": 55.0,
-            "level": "纯小白",
-            "reasoning": "语义分类: 作者小白=60, 面向小白=30, 决策依赖=80, 基础缺口=70, 营销=0, 专业深度=10. 证据: 还有溢价率3%，1.2元/股机会吗？.",
-            "sentiment": -0.15,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": [
-              "语义判断: 作者像真实小白 (60/100)",
-              "语义判断: 依赖他人决策 (80/100)"
-            ]
-          },
-          {
-            "title": "小白纳斯达克定投笔记分享",
-            "score": 52.5,
-            "level": "纯小白",
-            "reasoning": "语义分类: 作者小白=90, 面向小白=30, 决策依赖=5, 基础缺口=80, 营销=5, 专业深度=10. 证据: 小白, 纳斯达克定投笔记分享.",
-            "sentiment": 0.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": [
-              "语义判断: 作者像真实小白 (90/100)",
-              "语义判断: 基础知识缺口 (80/100)"
+              "语义判断: 作者像真实小白 (70/100)",
+              "语义判断: 依赖他人决策 (60/100)"
             ]
           }
         ]
       },
       "gold": {
-        "index": 23.9,
+        "index": 24.5,
         "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
         "details": {
           "total_posts": 97,
-          "valid_posts": 96,
-          "spam_posts": 1,
-          "newbie_posts": 14,
-          "pure_newbie": 3,
-          "newbie_ratio": 14.6,
-          "avg_newbie_score": 41.5,
-          "avg_sentiment": 22.1,
-          "purity_signal": 21.4,
-          "mom_buy_index": 19.0,
+          "valid_posts": 97,
+          "spam_posts": 0,
+          "newbie_posts": 18,
+          "pure_newbie": 4,
+          "newbie_ratio": 18.6,
+          "avg_newbie_score": 38.5,
+          "avg_sentiment": 20.6,
+          "purity_signal": 22.2,
+          "mom_buy_index": 14.3,
           "mom_sell_index": 0.0,
-          "buy_sell_ratio": 3.0,
-          "buy_count": 3,
+          "buy_sell_ratio": 2.0,
+          "buy_count": 2,
           "sell_count": 0
         },
         "top_newbie_posts": [
           {
-            "title": "黄金破 800，年初入坑亏 30% ！抄底吗",
-            "score": 72.2,
+            "title": "黄金暴跌之后：2026年11月—2027年黄金怎么",
+            "score": 67.8,
             "level": "纯小白",
-            "reasoning": "语义分类: 作者小白=85, 面向小白=10, 决策依赖=70, 基础缺口=90, 营销=0, 专业深度=0. 证据: 黄金破 800，年初入坑亏 30% ！抄底吗.",
-            "sentiment": -0.6,
+            "reasoning": "语义分类: 作者小白=80, 面向小白=70, 决策依赖=80, 基础缺口=85, 营销=0, 专业深度=5. 证据: 黄金暴跌之后：2026年11月—2027年黄金怎么.",
+            "sentiment": -0.1,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": [
-              "语义判断: 作者像真实小白 (85/100)",
-              "语义判断: 依赖他人决策 (70/100)"
+              "语义判断: 作者像真实小白 (80/100)",
+              "语义判断: 依赖他人决策 (80/100)"
             ]
           },
           {
-            "title": "大学生第一次买黄金",
-            "score": 55.2,
+            "title": "黄金还要跌，该咋整呀",
+            "score": 60.0,
             "level": "纯小白",
-            "reasoning": "语义分类: 作者小白=90, 面向小白=30, 决策依赖=20, 基础缺口=85, 营销=5, 专业深度=10. 证据: 大学生第一次买黄金.",
-            "sentiment": 0.1,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
+            "reasoning": "语义分类: 作者小白=70, 面向小白=5, 决策依赖=80, 基础缺口=45, 营销=0, 专业深度=0. 证据: 黄金还要跌, 该咋整呀.",
+            "sentiment": -0.55,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
             "key_signals": [
-              "语义判断: 作者像真实小白 (90/100)",
-              "语义判断: 基础知识缺口 (85/100)"
+              "语义判断: 作者像真实小白 (70/100)",
+              "语义判断: 依赖他人决策 (80/100)"
             ]
           },
           {
@@ -150,6 +150,19 @@
             ]
           },
           {
+            "title": "黄金为什么跌这么多？！",
+            "score": 51.0,
+            "level": "纯小白",
+            "reasoning": "语义分类: 作者小白=70, 面向小白=10, 决策依赖=30, 基础缺口=80, 营销=0, 专业深度=10. 证据: 黄金为什么跌这么多.",
+            "sentiment": -0.4,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": [
+              "语义判断: 作者像真实小白 (70/100)",
+              "语义判断: 基础知识缺口 (80/100)"
+            ]
+          },
+          {
             "title": "天注定我没有回本的命？？？？？每次一买就跌一卖就涨",
             "score": 47.5,
             "level": "偏小白",
@@ -161,40 +174,27 @@
               "语义判断: 作者像真实小白 (75/100)",
               "语义判断: 基础知识缺口 (65/100)"
             ]
-          },
-          {
-            "title": "我不卖它不涨，一卖就连涨二天",
-            "score": 45.8,
-            "level": "偏小白",
-            "reasoning": "语义分类: 作者小白=70, 面向小白=5, 决策依赖=10, 基础缺口=75, 营销=0, 专业深度=5. 证据: 我不卖它不涨, 一卖就连涨二天.",
-            "sentiment": -0.2,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": [
-              "语义判断: 作者像真实小白 (70/100)",
-              "语义判断: 基础知识缺口 (75/100)"
-            ]
           }
         ]
       },
       "cpo": {
-        "index": 34.7,
+        "index": 32.4,
         "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
         "details": {
           "total_posts": 91,
-          "valid_posts": 88,
-          "spam_posts": 3,
-          "newbie_posts": 24,
-          "pure_newbie": 11,
-          "newbie_ratio": 27.3,
-          "avg_newbie_score": 47.9,
-          "avg_sentiment": 24.6,
-          "purity_signal": 45.8,
-          "mom_buy_index": 23.0,
-          "mom_sell_index": 0.0,
-          "buy_sell_ratio": 5.0,
-          "buy_count": 5,
-          "sell_count": 0
+          "valid_posts": 87,
+          "spam_posts": 4,
+          "newbie_posts": 20,
+          "pure_newbie": 9,
+          "newbie_ratio": 23.0,
+          "avg_newbie_score": 46.8,
+          "avg_sentiment": 24.0,
+          "purity_signal": 45.0,
+          "mom_buy_index": 20.6,
+          "mom_sell_index": 9.2,
+          "buy_sell_ratio": 3.0,
+          "buy_count": 3,
+          "sell_count": 1
         },
         "top_newbie_posts": [
           {
@@ -211,19 +211,6 @@
             ]
           },
           {
-            "title": "CPO我要怎么回本",
-            "score": 75.0,
-            "level": "纯小白",
-            "reasoning": "语义分类: 作者小白=90, 面向小白=5, 决策依赖=75, 基础缺口=90, 营销=0, 专业深度=5. 证据: CPO我要怎么回本.",
-            "sentiment": -0.3,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": [
-              "语义判断: 作者像真实小白 (90/100)",
-              "语义判断: 依赖他人决策 (75/100)"
-            ]
-          },
-          {
             "title": "易中天涨停，哪位大的兄弟，能不能告诉我溢出的部分怎",
             "score": 69.5,
             "level": "纯小白",
@@ -233,6 +220,19 @@
             "intent_label": "⚪ 观望",
             "key_signals": [
               "语义判断: 作者像真实小白 (85/100)",
+              "语义判断: 依赖他人决策 (70/100)"
+            ]
+          },
+          {
+            "title": "0.548还有回本的机会吗",
+            "score": 67.0,
+            "level": "纯小白",
+            "reasoning": "语义分类: 作者小白=80, 面向小白=70, 决策依赖=70, 基础缺口=85, 营销=0, 专业深度=0. 证据: 0.548, 还有回本的机会吗.",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": [
+              "语义判断: 作者像真实小白 (80/100)",
               "语义判断: 依赖他人决策 (70/100)"
             ]
           },
@@ -265,36 +265,36 @@
         ]
       },
       "semiconductor": {
-        "index": 28.6,
+        "index": 28.7,
         "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
         "details": {
-          "total_posts": 92,
+          "total_posts": 90,
           "valid_posts": 87,
-          "spam_posts": 5,
-          "newbie_posts": 14,
+          "spam_posts": 3,
+          "newbie_posts": 17,
           "pure_newbie": 5,
-          "newbie_ratio": 16.1,
-          "avg_newbie_score": 42.6,
-          "avg_sentiment": 30.6,
-          "purity_signal": 35.7,
-          "mom_buy_index": 21.0,
-          "mom_sell_index": 20.0,
-          "buy_sell_ratio": 1.0,
-          "buy_count": 2,
+          "newbie_ratio": 19.5,
+          "avg_newbie_score": 40.1,
+          "avg_sentiment": 32.1,
+          "purity_signal": 29.4,
+          "mom_buy_index": 29.4,
+          "mom_sell_index": 18.3,
+          "buy_sell_ratio": 2.5,
+          "buy_count": 5,
           "sell_count": 2
         },
         "top_newbie_posts": [
           {
-            "title": "紫线是啥意思，谁知道",
-            "score": 75.0,
+            "title": "明天怎么样啊？明天该怎么操作？高开赶紧走，低开加仓",
+            "score": 74.0,
             "level": "纯小白",
-            "reasoning": "语义分类: 作者小白=92, 面向小白=5, 决策依赖=65, 基础缺口=90, 营销=0, 专业深度=0. 证据: 紫线是啥意思, 谁知道.",
-            "sentiment": 0.0,
+            "reasoning": "语义分类: 作者小白=85, 面向小白=5, 决策依赖=90, 基础缺口=80, 营销=0, 专业深度=5. 证据: 明天怎么样啊, 明天该怎么操作, 高开赶紧走.",
+            "sentiment": -0.2,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": [
-              "语义判断: 作者像真实小白 (92/100)",
-              "语义判断: 依赖他人决策 (65/100)"
+              "语义判断: 作者像真实小白 (85/100)",
+              "语义判断: 依赖他人决策 (90/100)"
             ]
           },
           {
@@ -324,19 +324,6 @@
             ]
           },
           {
-            "title": "下跌一半要吃一个涨停才回来，各位我们已经吃了多少个",
-            "score": 54.2,
-            "level": "纯小白",
-            "reasoning": "语义分类: 作者小白=75, 面向小白=10, 决策依赖=30, 基础缺口=80, 营销=0, 专业深度=10. 证据: 下跌一半要吃一个涨停才回来, 各位我们已经吃了多少个.",
-            "sentiment": -0.6,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": [
-              "语义判断: 作者像真实小白 (75/100)",
-              "语义判断: 基础知识缺口 (80/100)"
-            ]
-          },
-          {
             "title": "靠，这是干什么呀？0720我就下车了",
             "score": 51.5,
             "level": "纯小白",
@@ -347,6 +334,19 @@
             "key_signals": [
               "语义判断: 作者像真实小白 (80/100)",
               "语义判断: 基础知识缺口 (85/100)"
+            ]
+          },
+          {
+            "title": "存储芯片还能上车么？",
+            "score": 50.8,
+            "level": "纯小白",
+            "reasoning": "语义分类: 作者小白=60, 面向小白=0, 决策依赖=65, 基础缺口=40, 营销=0, 专业深度=0. 证据: 存储芯片还能上车么？.",
+            "sentiment": 0.5,
+            "intent": "buy",
+            "intent_label": "🟢 买入",
+            "key_signals": [
+              "语义判断: 作者像真实小白 (60/100)",
+              "语义判断: 依赖他人决策 (65/100)"
             ]
           }
         ]
@@ -798,6 +798,10 @@
       {
         "date": "2026-11-29",
         "index": 24.9
+      },
+      {
+        "date": "2026-11-30",
+        "index": 28.2
       }
     ],
     "gold": [
@@ -1244,6 +1248,10 @@
       {
         "date": "2026-11-29",
         "index": 23.9
+      },
+      {
+        "date": "2026-11-30",
+        "index": 24.5
       }
     ],
     "cpo": [
@@ -1690,6 +1698,10 @@
       {
         "date": "2026-11-29",
         "index": 34.7
+      },
+      {
+        "date": "2026-11-30",
+        "index": 32.4
       }
     ],
     "semiconductor": [
@@ -2136,8 +2148,12 @@
       {
         "date": "2026-11-29",
         "index": 28.6
+      },
+      {
+        "date": "2026-11-30",
+        "index": 28.7
       }
     ]
   },
-  "record_count": 111
+  "record_count": 112
 }
