@@ -1,19 +1,19 @@
 ---
-title: Mom Index Daily Report - 2026-11-30
+title: Mom Index Daily Report - 2026-12-01
 labels: documentation
 ---
 
 # Mom Index Daily Report
 
-Date: 2026-11-30
+Date: 2026-12-01
 
 Dashboard: https://marc-ko.github.io/mom-index/dashboard.html
 
 | Sector | Mom Index | Mom Buy | Mom Sell | Posts | Newbie Posts | Interpretation |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Nasdaq | 28.2 | 11.6 | 0.0 | 94 | 18 | 🟢 正常区间 — 小白参与度适中，无需特别操作 |
-| Gold | 24.5 | 14.3 | 0.0 | 97 | 18 | 🟢 正常区间 — 小白参与度适中，无需特别操作 |
-| CPO / Communications | 32.4 | 20.6 | 9.2 | 91 | 20 | 🟢 正常区间 — 小白参与度适中，无需特别操作 |
-| Semiconductor | 28.7 | 29.4 | 18.3 | 90 | 17 | 🟢 正常区间 — 小白参与度适中，无需特别操作 |
+| Nasdaq | 24.7 | 18.0 | 0.0 | 92 | 14 | 🟢 正常区间 — 小白参与度适中，无需特别操作 |
+| Gold | 28.5 | 10.4 | 16.6 | 94 | 24 | 🟢 正常区间 — 小白参与度适中，无需特别操作 |
+| CPO / Communications | 30.4 | 5.4 | 8.4 | 95 | 26 | 🟢 正常区间 — 小白参与度适中，无需特别操作 |
+| Semiconductor | 27.0 | 9.9 | 20.7 | 92 | 16 | 🟢 正常区间 — 小白参与度适中，无需特别操作 |
 
 Raw Rednote/Xiaohongshu post text is not published in this issue. Use the dashboard for the public snapshot and keep local scrape caches private.
