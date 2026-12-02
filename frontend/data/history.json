@@ -31892,6 +31892,360 @@
           ]
         }
       }
+    },
+    {
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T10:12:44.289284",
+      "sectors": {
+        "nasdaq": {
+          "index": 27.5,
+          "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
+          "details": {
+            "total_posts": 98,
+            "valid_posts": 97,
+            "spam_posts": 1,
+            "newbie_posts": 12,
+            "pure_newbie": 6,
+            "newbie_ratio": 12.4,
+            "avg_newbie_score": 44.0,
+            "avg_sentiment": 20.2,
+            "purity_signal": 50.0,
+            "mom_buy_index": 25.7,
+            "mom_sell_index": 9.3,
+            "buy_sell_ratio": 4.0,
+            "buy_count": 4,
+            "sell_count": 1
+          },
+          "top_newbie_posts": [
+            {
+              "title": "普通人买美股，最简单的办法是什么？",
+              "score": 74.0,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=85, 面向小白=10, 决策依赖=80, 基础缺口=90, 营销=0, 专业深度=5. 证据: 普通人买美股, 最简单的办法是什么.",
+              "sentiment": 0.0,
+              "intent": "buy",
+              "intent_label": "🟢 买入",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (85/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            },
+            {
+              "title": "今天应该有1.2%吧昨天赚了过夜了，今天大涨就走",
+              "score": 62.8,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=75, 面向小白=0, 决策依赖=80, 基础缺口=70, 营销=0, 专业深度=0. 证据: 今天应该有1.2%吧, 昨天赚了过夜了, 今天大涨就走.",
+              "sentiment": -0.2,
+              "intent": "sell",
+              "intent_label": "🔴 卖出",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (75/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            },
+            {
+              "title": "天塌了呀，我的纳指怎么绿了",
+              "score": 60.5,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=70, 面向小白=0, 决策依赖=60, 基础缺口=85, 营销=0, 专业深度=0. 证据: 天塼了呀，我的纳指怎么绿了.",
+              "sentiment": -0.5,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (70/100)",
+                "语义判断: 依赖他人决策 (60/100)"
+              ]
+            },
+            {
+              "title": "普通人如何购买纳指📈",
+              "score": 58.5,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=75, 面向小白=35, 决策依赖=65, 基础缺口=80, 营销=0, 专业深度=10. 证据: 普通人如何购买纳指📈.",
+              "sentiment": 0.0,
+              "intent": "buy",
+              "intent_label": "🟢 买入",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (75/100)",
+                "语义判断: 依赖他人决策 (65/100)"
+              ]
+            },
+            {
+              "title": "留学生第一支长持美股有推荐的吗",
+              "score": 50.0,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=65, 面向小白=60, 决策依赖=55, 基础缺口=65, 营销=0, 专业深度=0. 证据: 留学生第一支长持美股有推荐的吗.",
+              "sentiment": 0.0,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (65/100)",
+                "语义判断: 基础知识缺口 (65/100)"
+              ]
+            }
+          ]
+        },
+        "gold": {
+          "index": 26.8,
+          "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
+          "details": {
+            "total_posts": 96,
+            "valid_posts": 93,
+            "spam_posts": 3,
+            "newbie_posts": 21,
+            "pure_newbie": 6,
+            "newbie_ratio": 22.6,
+            "avg_newbie_score": 38.1,
+            "avg_sentiment": 20.0,
+            "purity_signal": 28.6,
+            "mom_buy_index": 8.8,
+            "mom_sell_index": 14.8,
+            "buy_sell_ratio": 1.0,
+            "buy_count": 2,
+            "sell_count": 2
+          },
+          "top_newbie_posts": [
+            {
+              "title": "现在可以进了吗？",
+              "score": 77.2,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=90, 面向小白=5, 决策依赖=85, 基础缺口=80, 营销=0, 专业深度=0. 证据: 现在可以进了吗？.",
+              "sentiment": 0.3,
+              "intent": "buy",
+              "intent_label": "🟢 买入",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (90/100)",
+                "语义判断: 依赖他人决策 (85/100)"
+              ]
+            },
+            {
+              "title": "小白时跟风买的黄金亏31% 现在我怎么处理",
+              "score": 77.2,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=95, 面向小白=95, 决策依赖=80, 基础缺口=92, 营销=4, 专业深度=0. 证据: 小白时, 跟风买的, 黄金.",
+              "sentiment": -0.2,
+              "intent": "sell",
+              "intent_label": "🔴 卖出",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (95/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            },
+            {
+              "title": "本想博个反弹结果被套死了，躺着吧，割肉是不可能割肉",
+              "score": 60.4,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=58, 面向小白=96, 决策依赖=68, 基础缺口=94, 营销=12, 专业深度=4. 证据: 本想博个反弹结果被套死了, 躺着吧, 割肉是不可能割肉.",
+              "sentiment": -0.88,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 依赖他人决策 (68/100)",
+                "语义判断: 基础知识缺口 (94/100)"
+              ]
+            },
+            {
+              "title": "刚卖了！不会要涨吧？",
+              "score": 57.2,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=65, 面向小白=0, 决策依赖=70, 基础缺口=60, 营销=0, 专业深度=0. 证据: 刚卖了！, 不会要涨吧？.",
+              "sentiment": -0.7,
+              "intent": "sell",
+              "intent_label": "🔴 卖出",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (65/100)",
+                "语义判断: 依赖他人决策 (70/100)"
+              ]
+            },
+            {
+              "title": "今天放量阳线 应该不会跌了，我要观察前高2376是否可",
+              "score": 52.2,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=70, 面向小白=5, 决策依赖=45, 基础缺口=70, 营销=0, 专业深度=0. 证据: 今天放量阳线, 应该不会跌了, 观察前高2376是否可.",
+              "sentiment": 0.3,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (70/100)",
+                "语义判断: 基础知识缺口 (70/100)"
+              ]
+            }
+          ]
+        },
+        "cpo": {
+          "index": 26.7,
+          "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
+          "details": {
+            "total_posts": 94,
+            "valid_posts": 88,
+            "spam_posts": 6,
+            "newbie_posts": 20,
+            "pure_newbie": 4,
+            "newbie_ratio": 22.7,
+            "avg_newbie_score": 42.0,
+            "avg_sentiment": 20.8,
+            "purity_signal": 20.0,
+            "mom_buy_index": 11.8,
+            "mom_sell_index": 6.1,
+            "buy_sell_ratio": 2.0,
+            "buy_count": 2,
+            "sell_count": 1
+          },
+          "top_newbie_posts": [
+            {
+              "title": "我好慌，怎么办，？",
+              "score": 86.8,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=90, 面向小白=5, 决策依赖=95, 基础缺口=80, 营销=0, 专业深度=0. 证据: 我好慌, 怎么办.",
+              "sentiment": -1.0,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (90/100)",
+                "语义判断: 依赖他人决策 (95/100)"
+              ]
+            },
+            {
+              "title": "有没有大佬帮我预测一下，我0.5的本什么时候才能回本",
+              "score": 76.0,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=90, 面向小白=10, 决策依赖=80, 基础缺口=85, 营销=0, 专业深度=0. 证据: 有没有大佬帮我预测一下，我0.5的本什么时候才能回本.",
+              "sentiment": 0.0,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (90/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            },
+            {
+              "title": "CPO我要怎么回本",
+              "score": 75.2,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=85, 面向小白=5, 决策依赖=80, 基础缺口=90, 营销=0, 专业深度=0. 证据: CPO我要怎么回本.",
+              "sentiment": -0.2,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (85/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            },
+            {
+              "title": "明天再跌5个点就可以买了",
+              "score": 51.0,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=60, 面向小白=20, 决策依赖=70, 基础缺口=60, 营销=0, 专业深度=0. 证据: 板块：cpo, 明天再跌5个点就可以买了.",
+              "sentiment": -0.1,
+              "intent": "buy",
+              "intent_label": "🟢 买入",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (60/100)",
+                "语义判断: 依赖他人决策 (70/100)"
+              ]
+            },
+            {
+              "title": "光头阳后缩量小阴如何应对？",
+              "score": 47.5,
+              "level": "偏小白",
+              "reasoning": "语义分类: 作者小白=60, 面向小白=10, 决策依赖=70, 基础缺口=65, 营销=0, 专业深度=30. 证据: 光头阳后缩量小阴如何应对？.",
+              "sentiment": 0.0,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (60/100)",
+                "语义判断: 依赖他人决策 (70/100)"
+              ]
+            }
+          ]
+        },
+        "semiconductor": {
+          "index": 28.5,
+          "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
+          "details": {
+            "total_posts": 93,
+            "valid_posts": 87,
+            "spam_posts": 6,
+            "newbie_posts": 18,
+            "pure_newbie": 6,
+            "newbie_ratio": 20.7,
+            "avg_newbie_score": 40.2,
+            "avg_sentiment": 26.0,
+            "purity_signal": 33.3,
+            "mom_buy_index": 16.9,
+            "mom_sell_index": 13.9,
+            "buy_sell_ratio": 1.0,
+            "buy_count": 2,
+            "sell_count": 2
+          },
+          "top_newbie_posts": [
+            {
+              "title": "被套在科技了，还能回本吗",
+              "score": 70.5,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=85, 面向小白=5, 决策依赖=75, 基础缺口=80, 营销=0, 专业深度=0. 证据: 被套在科技了，还能回本吗.",
+              "sentiment": -0.3,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (85/100)",
+                "语义判断: 依赖他人决策 (75/100)"
+              ]
+            },
+            {
+              "title": "要做T吗？要出一些不？大神们",
+              "score": 70.3,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=90, 面向小白=85, 决策依赖=65, 基础缺口=95, 营销=2, 专业深度=10. 证据: 要做T吗？, 要出一些不？, 大神们.",
+              "sentiment": 0.0,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (90/100)",
+                "语义判断: 依赖他人决策 (65/100)"
+              ]
+            },
+            {
+              "title": "1买进来了什么时候回本",
+              "score": 66.5,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=80, 面向小白=10, 决策依赖=70, 基础缺口=85, 营销=0, 专业深度=0. 证据: 1买进来了什么时候回本.",
+              "sentiment": -0.2,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (80/100)",
+                "语义判断: 依赖他人决策 (70/100)"
+              ]
+            },
+            {
+              "title": "明天高开的话追吗",
+              "score": 65.0,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=70, 面向小白=80, 决策依赖=80, 基础缺口=80, 营销=0, 专业深度=0. 证据: 明天高开的话追吗.",
+              "sentiment": 0.3,
+              "intent": "buy",
+              "intent_label": "🟢 买入",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (70/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            },
+            {
+              "title": "屡教不改，次次上当，当当都一样，同一个坑掉进去无数",
+              "score": 60.0,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=80, 面向小白=10, 决策依赖=60, 基础缺口=70, 营销=0, 专业深度=10. 证据: 屡教不改，次次上当，当当都一样，同一个坑掉进去无数.",
+              "sentiment": -0.2,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (80/100)",
+                "语义判断: 依赖他人决策 (60/100)"
+              ]
+            }
+          ]
+        }
+      }
     }
   ]
 }
