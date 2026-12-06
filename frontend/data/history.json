@@ -32951,6 +32951,359 @@
           ]
         }
       }
+    },
+    {
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T09:03:10.978509",
+      "sectors": {
+        "nasdaq": {
+          "index": 28.3,
+          "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
+          "details": {
+            "total_posts": 98,
+            "valid_posts": 95,
+            "spam_posts": 3,
+            "newbie_posts": 12,
+            "pure_newbie": 6,
+            "newbie_ratio": 12.6,
+            "avg_newbie_score": 50.7,
+            "avg_sentiment": 15.4,
+            "purity_signal": 50.0,
+            "mom_buy_index": 17.0,
+            "mom_sell_index": 0.0,
+            "buy_sell_ratio": 3.0,
+            "buy_count": 3,
+            "sell_count": 0
+          },
+          "top_newbie_posts": [
+            {
+              "title": "怎么买呀各位大佬",
+              "score": 78.2,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=90, 面向小白=5, 决策依赖=85, 基础缺口=90, 营销=0, 专业深度=0. 证据: 怎么买呀各位大佬.",
+              "sentiment": 0.0,
+              "intent": "buy",
+              "intent_label": "🟢 买入",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (90/100)",
+                "语义判断: 依赖他人决策 (85/100)"
+              ]
+            },
+            {
+              "title": "这个溢价啥意思有人能给通俗简单的讲一下吗",
+              "score": 73.0,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=90, 面向小白=5, 决策依赖=60, 基础缺口=90, 营销=0, 专业深度=0. 证据: 这个溢价啥意思, 通俗简单的讲一下.",
+              "sentiment": 0.0,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (90/100)",
+                "语义判断: 依赖他人决策 (60/100)"
+              ]
+            },
+            {
+              "title": "真不懂小红书上有些人跟疯了一样喜欢定投",
+              "score": 65.2,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=95, 面向小白=5, 决策依赖=20, 基础缺口=95, 营销=0, 专业深度=0. 证据: 真不懂小红书上有些人跟疯了一样喜欢定投.",
+              "sentiment": -0.1,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (95/100)",
+                "语义判断: 基础知识缺口 (95/100)"
+              ]
+            },
+            {
+              "title": "好纠结😖买美股，VOO和QQQ到底选哪个？",
+              "score": 61.5,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=80, 面向小白=10, 决策依赖=70, 基础缺口=75, 营销=5, 专业深度=5. 证据: 好纠结, 买美股, VOO和QQQ到底选哪个.",
+              "sentiment": -0.3,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (80/100)",
+                "语义判断: 依赖他人决策 (70/100)"
+              ]
+            },
+            {
+              "title": "场内这些ETF还跟美股走吗咋大A咋走它咋走。。。",
+              "score": 60.8,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=85, 面向小白=0, 决策依赖=35, 基础缺口=85, 营销=0, 专业深度=5. 证据: 场内这些ETF, 还跟美股走吗, 咋大A咋走它咋走.",
+              "sentiment": 0.0,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (85/100)",
+                "语义判断: 基础知识缺口 (85/100)"
+              ]
+            }
+          ]
+        },
+        "gold": {
+          "index": 30.9,
+          "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
+          "details": {
+            "total_posts": 99,
+            "valid_posts": 95,
+            "spam_posts": 4,
+            "newbie_posts": 18,
+            "pure_newbie": 7,
+            "newbie_ratio": 18.9,
+            "avg_newbie_score": 44.2,
+            "avg_sentiment": 32.2,
+            "purity_signal": 38.9,
+            "mom_buy_index": 18.6,
+            "mom_sell_index": 0.0,
+            "buy_sell_ratio": 4.0,
+            "buy_count": 4,
+            "sell_count": 0
+          },
+          "top_newbie_posts": [
+            {
+              "title": "几时回本",
+              "score": 74.5,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=90, 面向小白=10, 决策依赖=70, 基础缺口=90, 营销=0, 专业深度=0. 证据: 几时回本.",
+              "sentiment": -0.2,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (90/100)",
+                "语义判断: 依赖他人决策 (70/100)"
+              ]
+            },
+            {
+              "title": "完了！每次都是一买就跌7.623补了1000股，现在变成这",
+              "score": 63.5,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=80, 面向小白=10, 决策依赖=60, 基础缺口=70, 营销=0, 专业深度=10. 证据: 完了！, 每次都是一买就跌, 7.623补了1000股.",
+              "sentiment": -0.6,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (80/100)",
+                "语义判断: 依赖他人决策 (60/100)"
+              ]
+            },
+            {
+              "title": "📈黄金会跌到500以下吗？",
+              "score": 61.8,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=75, 面向小白=10, 决策依赖=65, 基础缺口=75, 营销=0, 专业深度=5. 证据: 📈黄金会跌到500以下吗？.",
+              "sentiment": -0.3,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (75/100)",
+                "语义判断: 依赖他人决策 (65/100)"
+              ]
+            },
+            {
+              "title": "完犊子了本想补仓回本，没想到补仓补到了山顶，成本变",
+              "score": 61.2,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=85, 面向小白=5, 决策依赖=30, 基础缺口=80, 营销=0, 专业深度=10. 证据: 完犊子了, 本想补仓回本, 没想到补仓补到了山顶.",
+              "sentiment": -0.6,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (85/100)",
+                "语义判断: 基础知识缺口 (80/100)"
+              ]
+            },
+            {
+              "title": "大佬预测一波明天啥情况",
+              "score": 61.0,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=70, 面向小白=10, 决策依赖=80, 基础缺口=70, 营销=0, 专业深度=10. 证据: 大佬预测一波明天啥情况.",
+              "sentiment": 0.1,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (70/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            }
+          ]
+        },
+        "cpo": {
+          "index": 23.7,
+          "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
+          "details": {
+            "total_posts": 93,
+            "valid_posts": 89,
+            "spam_posts": 4,
+            "newbie_posts": 15,
+            "pure_newbie": 2,
+            "newbie_ratio": 16.9,
+            "avg_newbie_score": 39.7,
+            "avg_sentiment": 25.3,
+            "purity_signal": 13.3,
+            "mom_buy_index": 11.1,
+            "mom_sell_index": 18.7,
+            "buy_sell_ratio": 0.3,
+            "buy_count": 1,
+            "sell_count": 3
+          },
+          "top_newbie_posts": [
+            {
+              "title": "谁能告诉我0。6啥时候能回本",
+              "score": 79.8,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=95, 面向小白=5, 决策依赖=80, 基础缺口=90, 营销=0, 专业深度=0. 证据: 谁能告诉我, 0。6, 啥时候能回本.",
+              "sentiment": -0.2,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (95/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            },
+            {
+              "title": "有没有大佬帮我预测一下，我0.5的本什么时候才能回本",
+              "score": 76.0,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=90, 面向小白=10, 决策依赖=80, 基础缺口=85, 营销=0, 专业深度=0. 证据: 有没有大佬帮我预测一下，我0.5的本什么时候才能回本.",
+              "sentiment": 0.0,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (90/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            },
+            {
+              "title": "以为要大涨了0.46全仓买入，吐血了。",
+              "score": 49.1,
+              "level": "偏小白",
+              "reasoning": "语义分类: 作者小白=78, 面向小白=0, 决策依赖=5, 基础缺口=65, 营销=0, 专业深度=0. 证据: 以为要大涨了, 0.46全仓买入, 吐血了.",
+              "sentiment": 0.35,
+              "intent": "buy",
+              "intent_label": "🟢 买入",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (78/100)",
+                "语义判断: 基础知识缺口 (65/100)"
+              ]
+            },
+            {
+              "title": "昨天跑了今天忘记买了看下周有没有机会",
+              "score": 44.0,
+              "level": "偏小白",
+              "reasoning": "语义分类: 作者小白=70, 面向小白=60, 决策依赖=20, 基础缺口=70, 营销=0, 专业深度=10. 证据: 昨天跑了今天忘记买了看下周有没有机会.",
+              "sentiment": 0.0,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (70/100)",
+                "语义判断: 基础知识缺口 (70/100)"
+              ]
+            },
+            {
+              "title": "兄弟们，皮衣黄暴跌百分之9啦，易中天周一要黄啦",
+              "score": 42.5,
+              "level": "偏小白",
+              "reasoning": "语义分类: 作者小白=60, 面向小白=10, 决策依赖=15, 基础缺口=55, 营销=0, 专业深度=5. 证据: 兄弟们, 皮衣黄暴跌百分之9啦, 易中天周一要黄啦.",
+              "sentiment": -0.7,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (60/100)"
+              ]
+            }
+          ]
+        },
+        "semiconductor": {
+          "index": 27.1,
+          "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
+          "details": {
+            "total_posts": 93,
+            "valid_posts": 90,
+            "spam_posts": 3,
+            "newbie_posts": 16,
+            "pure_newbie": 6,
+            "newbie_ratio": 17.8,
+            "avg_newbie_score": 40.1,
+            "avg_sentiment": 21.6,
+            "purity_signal": 37.5,
+            "mom_buy_index": 22.5,
+            "mom_sell_index": 0.0,
+            "buy_sell_ratio": 4.0,
+            "buy_count": 4,
+            "sell_count": 0
+          },
+          "top_newbie_posts": [
+            {
+              "title": "完蛋了满仓被套了现在充话费都没钱了咋整亏钱一股不卖",
+              "score": 82.0,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=90, 面向小白=0, 决策依赖=80, 基础缺口=85, 营销=0, 专业深度=0. 证据: 完蛋了, 满仓被套了, 现在充话费都没钱了.",
+              "sentiment": -0.8,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (90/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            },
+            {
+              "title": "想问问各位赔了24个点还有机会回本吗",
+              "score": 79.0,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=90, 面向小白=10, 决策依赖=80, 基础缺口=85, 营销=0, 专业深度=0. 证据: 想问问各位赔了24个点还有机会回本吗.",
+              "sentiment": -0.5,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (90/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            },
+            {
+              "title": "麻袋准备好了，明天收钱",
+              "score": 71.8,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=85, 面向小白=10, 决策依赖=80, 基础缺口=95, 营销=0, 专业深度=5. 证据: 麻袋准备好了, 明天, 收钱.",
+              "sentiment": 0.0,
+              "intent": "neutral",
+              "intent_label": "⚪ 观望",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (85/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            },
+            {
+              "title": "能冲吗？很多散户就解套了",
+              "score": 60.0,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=65, 面向小白=10, 决策依赖=80, 基础缺口=70, 营销=0, 专业深度=5. 证据: 能冲吗？, 很多散户就解套了.",
+              "sentiment": 0.3,
+              "intent": "buy",
+              "intent_label": "🟢 买入",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (65/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            },
+            {
+              "title": "1128亿，华为算力华为昇腾还能上车吗？",
+              "score": 54.2,
+              "level": "纯小白",
+              "reasoning": "语义分类: 作者小白=65, 面向小白=10, 决策依赖=80, 基础缺口=55, 营销=0, 专业深度=20. 证据: 1128亿, 华为算力, 华为昇腾.",
+              "sentiment": 0.45,
+              "intent": "buy",
+              "intent_label": "🟢 买入",
+              "key_signals": [
+                "语义判断: 作者像真实小白 (65/100)",
+                "语义判断: 依赖他人决策 (80/100)"
+              ]
+            }
+          ]
+        }
+      }
     }
   ]
 }
